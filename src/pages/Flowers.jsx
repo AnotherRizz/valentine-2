@@ -60,6 +60,7 @@ export default function Flowers() {
             I can’t always explain, but always feel.
           world brighter and my heart feel fuller. 
           </p>
+          <p className="text-xl my-2 font-bold">from: Leaa</p>
           <br />
          <Link to="/home" className="text-center mt-12 px-4 py-2 bg-pink-600 rounded-xl text-white">Back</Link>
         </motion.div>

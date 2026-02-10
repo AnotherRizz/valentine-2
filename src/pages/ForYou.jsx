@@ -27,13 +27,13 @@ export default function ForYou() {
           transition={{ duration: 0.6 }}
           className="p-8 md:p-10 bg-pink-100 overflow-y-auto"
         >
-          <h2 className="text-3xl font-bold mb-4">Happy Valentine 💗</h2>
+          <h2 className="text-3xl font-bold mb-4">Happy Valentine Onty Kiten💗</h2>
 
           <div className="space-y-4 text-gray-700 leading-relaxed">
             <p>
               Even though miles separate us, I feel you in every laugh,
               every story, and every moment we’ve shared. You’re not
-              just a friend, you’re home in a person.
+              just a Onty, you’re home in a person.
             </p>
 
             <p>
@@ -50,12 +50,12 @@ export default function ForYou() {
 
             <p>
               I may not say it often, but I’m really grateful to have
-              you as my best friend. You make ordinary days feel warm
+              you as my Onty Kiten. You make ordinary days feel warm
               and meaningful.
             </p>
 
             <p className="font-semibold pt-4">
-              Happy Valentine’s Day, for the best friend who means so
+              Happy Valentine’s Day, for the Onty Kiten who means so
               much to me.
             </p>
           </div>
